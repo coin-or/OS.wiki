@@ -9,3 +9,5 @@ Add `--debug for creating a version for debugging`
 6. make install
 
 Note that make distclean can be used to bring the configuration to its initial version.
+
+See https://ma.juii.net/blog/install-coin-or.
